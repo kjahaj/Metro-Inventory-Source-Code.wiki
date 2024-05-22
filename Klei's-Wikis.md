@@ -19,10 +19,24 @@
 
 ## April | Second week
 
-* NEW: Inserting stock no longer pops an alert either telling you that the data was inserted successfully or it failed. Now it is part of the UI. With minor changes in **Controll** files (JS) now it is displayed under data insertion.
+* NEW: Inserting stock no longer pops an alert either telling you that the data was inserted successfully or it failed. Now it is part of the UI. With minor changes in **Control** files (JS) now it is displayed under data insertion.
 * Fixed bug where tickets sometimes were not able to be deleted.  
 
 ## April | Third week  
 
-* 
+* Adding **`config.php`** which is a file outside the project root. This is a good safety measure as in the config file are all passwords for the database, all server credentials as well as the default log-in page. By being outside the document root it would be safer as the project itself holds no sensitive information. (**Project can NOT run without this file**)  
 
+## April | Fourth week  
+
+* Updated Dashboard to display LOGS (Only available for HR)
+* Minor bug fixes an visual bugs.  
+
+## May | First week  
+
+* NEW: Tickets now are displayed in the Dashboard. Three latest tickets will be available for HR, IT, SERVICE to see immediately and take actions as soon as they log in the system.
+* NEW: Dashboard now shows total stock too.  
+
+## May | Second week  
+
+* Deleting stock is no longer an Alert. It shows underneath the stock table.
+* Last touches, ready for presentation.
