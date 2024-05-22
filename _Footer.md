@@ -1,37 +1,41 @@
 # March | First week   
-* Fixed the adminIndex.php   
+* This week I worked with the sidebar and its animation   
 * Fixed the navbar and the positioning   
-* Worked with the login page and added the logo   
+* Worked with the appearance of the created tickets in manageTicket.php   
 ---   
 
 # March | Second week  
-* This week I worked with the sidebar and added some icons for the corresponding pages   
-* Fixed the background and I added a background image   
+* This week I worked with the corresponding buttons of the created tickets   
+
 ---   
    
 # April | First week   
-* This week I worked with the stockCheck.php   
-* Added a new div which will display the stocks deleted and I styled it
+* This week I worked with the login page   
+* Added a new background image   
+* Worked with the positioning   
+
 ---   
 
    
 # April | Second week   
-* This week I worked with insertStock.php   
-* I edited the table and also fixed the positioning   
+* This week I worked with the Admin Dashboard in adminIndex.php   
+* I added the required divs and styled them properly   
 ---   
+
 # April | Third week   
-* This week I worked with the manage-ticket.php   
-* I added the required divs and did some fixing   
+* This week I started working with the responsivity of the website   
 ---   
+
 # April | Fourth week   
-* Added a "Create Ticket" button   
-* Added a shrink animation when the sidebar button is clicked   
+* This week i also worked with the log in page's responsivity   
+* Did some minor bug fixing   
 ---   
 # May | First week   
-* This week I did some overall bug fixing   
+* This week I worked with the insertStock.php   
+* Added the input categories and also an "Insert" button   
 ---   
 # May | Second week   
-* This week I did some final touches   
+* This week I did some bug fixes   
 * Ready for presentation   
 ---
 
